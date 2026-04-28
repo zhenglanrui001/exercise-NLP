@@ -1,0 +1,18 @@
+.idea/
+__pycache__/
+*.pyc
+
+# 模型
+*.pt
+*.pth
+
+# 数据
+data/
+*.jsonl
+*.csv
+*.arrow
+*.bz2
+
+# 日志
+logs/
+events.out.*
